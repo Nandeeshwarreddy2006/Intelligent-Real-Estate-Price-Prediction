@@ -7,26 +7,66 @@ import sys
 from pathlib import Path
 from typing import Any, Dict
 
+
 # --------------------------------------------------
 # PROJECT PATH CONFIGURATION
 # --------------------------------------------------
 
+from pathlib import Path
+import sys
+
+# Get the main project directory (where app.py is located)
 ROOT_DIR = Path(__file__).resolve().parent
+
+# Get the src folder located beside app.py
 SRC_DIR = ROOT_DIR / "src"
 
+# Add project root to Python import path
 if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
-if not SRC_DIR.exists():
+# Verify src folder exists
+if not SRC_DIR.is_dir():
     raise FileNotFoundError(
         f"Source folder not found: {SRC_DIR}. "
-        "Make sure the src folder is beside app.py."
+        "Make sure src is directly beside app.py."
     )
 
-if not (SRC_DIR / "__init__.py").exists():
+# Verify Python package initialization file
+if not (SRC_DIR / "__init__.py").is_file():
     raise FileNotFoundError(
-        "src/__init__.py is missing. Upload this file to GitHub."
+        "src/__init__.py is missing. "
+        "Please upload it inside the src folder."
     )
+
+# Verify important application modules
+required_modules = [
+    "data_generator.py",
+    "evaluation.py",
+    "pages_modeling.py",
+    "pages_overview.py",
+    "pages_trust_lab.py",
+    "prediction.py",
+    "preprocessing.py",
+    "report_generator.py",
+    "studio_panel.py",
+    "train_model.py",
+    "ui_components.py",
+    "xai_ethics.py",
+]
+
+missing_modules = [
+    module for module in required_modules
+    if not (SRC_DIR / module).is_file()
+]
+
+if missing_modules:
+    raise FileNotFoundError(
+        "Missing files inside src folder: "
+        + ", ".join(missing_modules)
+    )
+
+# Project paths are ready
 
 # --------------------------------------------------
 # LIBRARY IMPORTS
