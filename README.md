@@ -1,6 +1,16 @@
-# 🏡 Intelligent Real Estate Price Prediction
+# 🏡 PropVal AI – Intelligent Real Estate Price Prediction
 
 ### Machine Learning-Based Property Price Prediction System
+
+<p align="center">
+  <a href="https://enhamyggkm5appcvf9eyx62.streamlit.app/">
+    <strong>🚀 LIVE DASHBOARD – TRY PROPVAL AI</strong>
+  </a>
+</p>
+
+**GitHub Repository:** [Intelligent Real Estate Price Prediction](https://github.com/Nandeeshwarreddy2006/Intelligent-Real-Estate-Price-Prediction)
+
+---
 
 ## 📌 Project Overview
 
@@ -32,17 +42,18 @@ An interactive dashboard built using Python and Streamlit allows users to enter 
 | Scikit-learn | Machine Learning algorithms |
 | Streamlit | Interactive dashboard |
 | Joblib | Model saving and loading |
+| Plotly | Interactive visualizations |
 | Git & GitHub | Version control |
 
 ## 📊 Dataset
 
-**Dataset:** Ames Housing Dataset
+**Dataset:** Residential Housing Dataset (`housing.csv`)
 
-The dataset contains residential property information and historical sale prices.
+The dataset contains residential property information and property prices.
 
 Important features include:
 
-- Overall property quality
+- Property quality
 - Living area (square feet)
 - Number of bedrooms
 - Number of bathrooms
@@ -52,15 +63,9 @@ Important features include:
 - Property condition
 - Sale price (target variable)
 
-Dataset sources:
-
-- [OpenML – Ames Housing](https://www.openml.org/search?type=data&status=active&id=42165)
-- [Kaggle – Ames Housing Dataset](https://www.kaggle.com/datasets/prevek18/ames-housing-dataset)
-
 ## 🧠 Machine Learning Algorithms
 
 ### Supervised Learning
-
 - Linear Regression
 - Decision Tree Regression
 - Random Forest Regression
@@ -68,13 +73,11 @@ Dataset sources:
 - K-Nearest Neighbors Regression
 
 ### Unsupervised Learning
-
 - K-Means Clustering
 - Principal Component Analysis (PCA)
 - Anomaly Detection
 
 ### Model Optimization
-
 - GridSearchCV
 - RandomizedSearchCV
 - K-Fold Cross Validation
@@ -95,18 +98,18 @@ The project applies the following preprocessing techniques:
 
 ## 📈 Model Evaluation
 
-The Machine Learning models are evaluated using:
+Machine Learning models are evaluated using:
 
 - Mean Absolute Error (MAE)
 - Mean Squared Error (MSE)
 - Root Mean Squared Error (RMSE)
 - R-Squared (R²) Score
 
-The models are compared to identify the most suitable algorithm for property price prediction.
+The models are compared to identify suitable algorithms for property price prediction.
 
 ## 📊 Dashboard Features
 
-The interactive dashboard is designed with the following sections:
+The interactive dashboard includes:
 
 1. **Home Dashboard** – Dataset overview and important statistics.
 2. **Price Prediction** – Predict estimated property prices using user inputs.
@@ -115,42 +118,56 @@ The interactive dashboard is designed with the following sections:
 5. **Data Analytics** – Explore price distributions, correlations, and feature importance.
 6. **ML Insights & Ethics** – Understand model fairness, bias, and privacy considerations.
 
+## 🌐 Live Application
+
+The PropVal AI application is deployed using Streamlit Community Cloud.
+
+**[Click here to open the live dashboard](https://enhamyggkm5appcvf9eyx62.streamlit.app/)**
+
 ## 📂 Project Structure
+
 ```text
 Intelligent-Real-Estate-Price-Prediction/
-├── app.py                          # Main 16-module Streamlit workbench
-├── requirements.txt                # Python dependencies
-├── README.md                       # Documentation & deployment guide
-├── dataset/
-│   └── housing.csv                 # Realistic Indian residential housing dataset (1,500+ rows)
-├── models/
-│   ├── linear_regression.pkl       # Trained Linear Regression pipeline
-│   ├── decision_tree.pkl           # Trained Decision Tree pipeline
-│   ├── random_forest.pkl           # Trained Random Forest pipeline
-│   └── model_metadata.json         # Evaluation metrics & feature schema
+│
+├── app.py
+├── requirements.txt
+├── README.md
+│
 ├── src/
 │   ├── __init__.py
-│   ├── data_generator.py           # Indian housing dataset synthesizer & loader
-│   ├── preprocessing.py            # Imputation, outlier capping, encoding, scaling, splitting
-│   ├── train_model.py              # 7 regressors, ensembles, Grid/RandomSearchCV, KMeans & PCA
-│   ├── evaluation.py               # MAE, MSE, RMSE, R², Adj R², Q-Q, K-Fold CV, Classification metrics
-│   ├── prediction.py               # Valuation, 90% CI gauge, price/sqft benchmarks, 5-yr forecast
-│   ├── xai_ethics.py               # Feature importance, permutation importance, SHAP, fairness audit
-│   ├── report_generator.py         # Exportable HTML (print-to-PDF) & CSV reports
-│   ├── ui_components.py            # Executive PropTech CSS, JS count-up KPIs & Plotly styling
-│   ├── studio_panel.py             # Module 16: Live Data & Feature Studio
-│   ├── pages_overview.py           # Modules 1–4
-│   ├── pages_modeling.py           # Modules 5–10
-│   └── pages_trust_lab.py          # Modules 11–15
+│   ├── data_generator.py
+│   ├── evaluation.py
+│   ├── pages_modeling.py
+│   ├── pages_overview.py
+│   ├── pages_trust_lab.py
+│   ├── prediction.py
+│   ├── preprocessing.py
+│   ├── report_generator.py
+│   ├── studio_panel.py
+│   ├── train_model.py
+│   ├── ui_components.py
+│   └── xai_ethics.py
+│
+├── dataset/
+│   └── housing.csv
+│
+├── models/
+│   ├── decision_tree.pkl
+│   ├── linear_regression.pkl
+│   ├── random_forest.pkl
+│   └── model_metadata.json
+│
 ├── notebooks/
-│   └── model_experiments.ipynb     # End-to-end Jupyter Notebook experiments
+│   └── model_experiments.ipynb
+│
 ├── screenshots/
-│   └── dashboard.png               # Executive dashboard screenshot
+│   └── dashboard.png
+│
 └── docs/
-    ├── Project_Presentation.pptx   # 14-slide PowerPoint presentation
-    ├── PPT_Content_Guide.md        # Slide-by-slide speaker notes & guide
-    ├── Project_Report.md           # Full academic & technical project report
-    └── Project_Report.html         # Print-ready HTML/PDF project report
+    ├── PPT_Content_Guide.md
+    ├── Project_Report.html
+    ├── Project_Report.md
+    └── PropVal_AI_Presentation.pptx
 ```
 
 ## ⚙️ Installation and Setup
@@ -158,7 +175,7 @@ Intelligent-Real-Estate-Price-Prediction/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Intelligent-Real-Estate-Price-Prediction.git
+git clone https://github.com/Nandeeshwarreddy2006/Intelligent-Real-Estate-Price-Prediction.git
 ```
 
 ### 2. Navigate to the Project Folder
@@ -183,7 +200,7 @@ The dashboard will open in your browser.
 
 ## 🎓 Academic Relevance
 
-This project applies the concepts covered in the Machine Learning course (2026–27).
+This project applies concepts covered in the Machine Learning course (2026–27).
 
 | Unit | Concepts Implemented |
 |---|---|
@@ -198,7 +215,7 @@ This project applies the concepts covered in the Machine Learning course (2026�
 
 - **CO4:** Evaluate the performance of Machine Learning algorithms using validation techniques.
 - **CO5:** Develop a Machine Learning project using Scikit-learn and real-world datasets.
-- **CO6:** Analyze the ethical and social implications of Machine Learning.
+- **CO6:** Analyze the ethical and social implications of ML.
 
 ## 🔐 Ethical Considerations
 
@@ -215,7 +232,7 @@ This project applies the concepts covered in the Machine Learning course (2026�
 - Interactive maps for property visualization.
 - Advanced ensemble learning techniques.
 - Explainable AI for prediction transparency.
-- Cloud deployment and improved scalability.
+- Improved cloud deployment and scalability.
 
 ## 👨‍💻 Author
 
@@ -224,7 +241,9 @@ This project applies the concepts covered in the Machine Learning course (2026�
 B.Tech – Computer Science and Engineering  
 Specialization: Data Science and Data Engineering
 
-GitHub: [Nandeeshwarreddy2006](https://github.com/Nandeeshwarreddy2006)
+- **GitHub:** [Nandeeshwarreddy2006](https://github.com/Nandeeshwarreddy2006)
+- **Project Repository:** [Intelligent Real Estate Price Prediction](https://github.com/Nandeeshwarreddy2006/Intelligent-Real-Estate-Price-Prediction)
+- **Live Dashboard:** [PropVal AI](https://enhamyggkm5appcvf9eyx62.streamlit.app/)
 
 ---
 
