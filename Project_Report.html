@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>PropVal AI — Complete Project Report</title>
+<style>
+  body { font-family: 'Segoe UI', Inter, Arial, sans-serif; color: #0F172A; background: #F8FAFC; margin: 0; padding: 38px; line-height: 1.6; }
+  .page { max-width: 960px; margin: 0 auto; background: #FFFFFF; padding: 44px 52px; border-radius: 16px; border: 1px solid #E2E8F0; box-shadow: 0 12px 32px rgba(15,23,42,0.06); }
+  .cover { background: linear-gradient(125deg, #0F172A, #1E1B4B); color: #FFFFFF; padding: 34px; border-radius: 14px; margin-bottom: 28px; }
+  .cover h1 { margin: 8px 0; font-size: 28px; }
+  .tag { display: inline-block; background: rgba(16,185,129,0.2); color: #34D399; border: 1px solid rgba(16,185,129,0.5); padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  h2 { color: #0F172A; border-left: 4px solid #4F46E5; padding-left: 12px; margin-top: 30px; font-size: 20px; }
+  h3 { color: #1E293B; margin-top: 20px; font-size: 16px; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 13.5px; }
+  th { background: #0F172A; color: #FFFFFF; padding: 10px 12px; text-align: left; }
+  td { padding: 9px 12px; border-bottom: 1px solid #E2E8F0; }
+  tr:nth-child(even) { background: #F8FAFC; }
+  .kpi-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 18px 0; }
+  .kpi { background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 12px; padding: 14px; }
+  .kpi .lbl { font-size: 11px; color: #64748B; font-weight: 700; text-transform: uppercase; }
+  .kpi .val { font-size: 22px; font-weight: 800; color: #4F46E5; margin-top: 4px; }
+  @media print { body { background: #fff; padding: 0; } .page { box-shadow: none; border: none; padding: 20px; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="cover">
+    <span class="tag">ACADEMIC & TECHNICAL PROJECT REPORT</span>
+    <h1>Intelligent Real Estate Price Prediction & Machine Learning Workbench (PropVal AI)</h1>
+    <p style="color:#CBD5E1; margin:0;">16-Module Executive PropTech Platform | Python • Streamlit • Scikit-Learn • XGBoost • SHAP • Plotly</p>
+  </div>
+
+  <div class="kpi-row">
+    <div class="kpi"><div class="lbl">Dataset Size</div><div class="val">1,500 Clean</div></div>
+    <div class="kpi"><div class="lbl">Champion Model</div><div class="val">XGBoost</div></div>
+    <div class="kpi"><div class="lbl">Holdout Test R²</div><div class="val">0.9676</div></div>
+    <div class="kpi"><div class="lbl">Holdout RMSE</div><div class="val">₹32.50 L</div></div>
+  </div>
+
+  <h2>1. Abstract & Objectives</h2>
+  <p>PropVal AI automates residential real estate valuation across 8 Indian metropolitan cities using leakage-free Scikit-Learn and XGBoost pipelines, SHAP explainability, subgroup fairness auditing, and a real-time Data &amp; Feature Studio. The system integrates 16 interactive modules inside a cohesive Executive PropTech Streamlit interface.</p>
+
+  <h2>2. Dataset & Preprocessing Summary</h2>
+  <ul>
+    <li><strong>Source Schema:</strong> 1,518 raw property listings across Mumbai, Bengaluru, Delhi NCR, Hyderabad, Pune, Chennai, Kolkata, and Ahmedabad (19 columns).</li>
+    <li><strong>Data Cleaning:</strong> Imputed 166 missing values (Median/Mean/KNN), removed 18 duplicate listings, and capped 269 outliers via IQR ($1.5 \times \text{IQR}$).</li>
+    <li><strong>Feature Pipeline:</strong> One-Hot / Target Encoding for categorical attributes and StandardScaler / MinMaxScaler / RobustScaler inside <code>ColumnTransformer</code>.</li>
+  </ul>
+
+  <h2>3. Model Benchmark Leaderboard (80/20 Split)</h2>
+  <table>
+    <thead><tr><th>Model</th><th>Test R²</th><th>Adj. R²</th><th>RMSE (₹ L)</th><th>MAE (₹ L)</th><th>MAPE (%)</th><th>Train Time (ms)</th></tr></thead>
+    <tbody>
+      <tr><td><strong>XGBoost</strong></td><td><strong>0.9676</strong></td><td><strong>0.9581</strong></td><td><strong>32.50</strong></td><td><strong>22.16</strong></td><td><strong>11.13%</strong></td><td>180.22</td></tr>
+      <tr><td>Gradient Boosting</td><td>0.9609</td><td>0.9494</td><td>35.73</td><td>25.01</td><td>12.18%</td><td>410.07</td></tr>
+      <tr><td>Random Forest</td><td>0.9293</td><td>0.9084</td><td>48.04</td><td>32.29</td><td>16.40%</td><td>228.50</td></tr>
+      <tr><td>Linear Regression</td><td>0.9049</td><td>0.8769</td><td>55.69</td><td>41.95</td><td>26.68%</td><td>44.43</td></tr>
+      <tr><td>Ridge Regression</td><td>0.9047</td><td>0.8767</td><td>55.74</td><td>41.34</td><td>25.27%</td><td>16.13</td></tr>
+      <tr><td>Lasso Regression</td><td>0.9046</td><td>0.8766</td><td>55.77</td><td>41.57</td><td>25.66%</td><td>18.14</td></tr>
+      <tr><td>Decision Tree</td><td>0.8301</td><td>0.7801</td><td>74.44</td><td>48.46</td><td>23.87%</td><td>20.62</td></tr>
+    </tbody>
+  </table>
+
+  <h2>4. Advanced Modules & Verification</h2>
+  <ul>
+    <li><strong>5-Fold Cross-Validation:</strong> Mean $R^2 = 0.9407 \pm 0.0194$ confirming strong out-of-sample stability.</li>
+    <li><strong>Ensemble Learning:</strong> Stacking Regressor achieved $R^2 = 0.9401$ (vs. single Decision Tree $0.8301$).</li>
+    <li><strong>Explainable AI (SHAP):</strong> Local Waterfall decomposes predictions from dataset baseline (₹245.97 L) to final valuation (₹242.56 L).</li>
+    <li><strong>Fairness & Lab:</strong> Cross-city MAPE disparity ratio = 1.82x with 0 PII fields exposed; Classification Lab reached 77.6% accuracy &amp; 0.8405 ROC-AUC.</li>
+    <li><strong>Live Data & Feature Studio (Module 16):</strong> Supports live record CRUD and custom feature creation with automatic real-time retraining.</li>
+  </ul>
+
+  <h2>5. Conclusion</h2>
+  <p>PropVal AI delivers an end-to-end, reproducible, and transparent Machine Learning workbench suitable for both academic evaluation and cloud deployment via GitHub + Streamlit Community Cloud. <em>(Tip: Press Ctrl+P in any browser to save this report directly as a formatted PDF.)</em></p>
+</div>
+</body>
+</html>
