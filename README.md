@@ -116,33 +116,41 @@ The interactive dashboard is designed with the following sections:
 6. **ML Insights & Ethics** – Understand model fairness, bias, and privacy considerations.
 
 ## 📂 Project Structure
-
 ```text
 Intelligent-Real-Estate-Price-Prediction/
-│
-├── app.py
-├── requirements.txt
-├── README.md
-│
+├── app.py                          # Main 16-module Streamlit workbench
+├── requirements.txt                # Python dependencies
+├── README.md                       # Documentation & deployment guide
 ├── dataset/
-│   └── housing.csv
-│
+│   └── housing.csv                 # Realistic Indian residential housing dataset (1,500+ rows)
 ├── models/
-│   ├── linear_regression.pkl
-│   ├── decision_tree.pkl
-│   └── random_forest.pkl
-│
+│   ├── linear_regression.pkl       # Trained Linear Regression pipeline
+│   ├── decision_tree.pkl           # Trained Decision Tree pipeline
+│   ├── random_forest.pkl           # Trained Random Forest pipeline
+│   └── model_metadata.json         # Evaluation metrics & feature schema
 ├── src/
-│   ├── preprocessing.py
-│   ├── train_model.py
-│   ├── evaluation.py
-│   └── prediction.py
-│
+│   ├── __init__.py
+│   ├── data_generator.py           # Indian housing dataset synthesizer & loader
+│   ├── preprocessing.py            # Imputation, outlier capping, encoding, scaling, splitting
+│   ├── train_model.py              # 7 regressors, ensembles, Grid/RandomSearchCV, KMeans & PCA
+│   ├── evaluation.py               # MAE, MSE, RMSE, R², Adj R², Q-Q, K-Fold CV, Classification metrics
+│   ├── prediction.py               # Valuation, 90% CI gauge, price/sqft benchmarks, 5-yr forecast
+│   ├── xai_ethics.py               # Feature importance, permutation importance, SHAP, fairness audit
+│   ├── report_generator.py         # Exportable HTML (print-to-PDF) & CSV reports
+│   ├── ui_components.py            # Executive PropTech CSS, JS count-up KPIs & Plotly styling
+│   ├── studio_panel.py             # Module 16: Live Data & Feature Studio
+│   ├── pages_overview.py           # Modules 1–4
+│   ├── pages_modeling.py           # Modules 5–10
+│   └── pages_trust_lab.py          # Modules 11–15
 ├── notebooks/
-│   └── model_experiments.ipynb
-│
-└── screenshots/
-    └── dashboard.png
+│   └── model_experiments.ipynb     # End-to-end Jupyter Notebook experiments
+├── screenshots/
+│   └── dashboard.png               # Executive dashboard screenshot
+└── docs/
+    ├── Project_Presentation.pptx   # 14-slide PowerPoint presentation
+    ├── PPT_Content_Guide.md        # Slide-by-slide speaker notes & guide
+    ├── Project_Report.md           # Full academic & technical project report
+    └── Project_Report.html         # Print-ready HTML/PDF project report
 ```
 
 ## ⚙️ Installation and Setup
