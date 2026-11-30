@@ -347,25 +347,25 @@ def main() -> None:
         )
 
     module_router = {
-        "1. Home Dashboard": render_home_dashboard,
-        "2. Dataset Explorer": lambda: render_dataset_explorer(
+        " Home Dashboard": render_home_dashboard,
+        " Dataset Explorer": lambda: render_dataset_explorer(
             retrain_pipeline
         ),
-        "3. Data Preprocessing": lambda: render_data_preprocessing(
+        " Data Preprocessing": lambda: render_data_preprocessing(
             retrain_pipeline
         ),
-        "4. Exploratory Data Analysis": render_eda_suite,
-        "5. Price Prediction": render_price_prediction,
-        "6. ML Model Comparison": render_model_comparison,
-        "7. Model Evaluation": render_model_evaluation,
-        "8. Clustering & PCA": render_clustering_pca,
-        "9. Hyperparameter Tuning": render_hyperparameter_tuning,
-        "10. Ensemble Learning": render_ensemble_learning,
-        "11. Explainable AI": render_explainable_ai,
-        "12. AI Ethics & Fairness": render_ai_ethics_fairness,
-        "13. ML Practical Laboratory": render_ml_practical_lab,
-        "14. Reports & History": render_reports_history,
-        "15. About Project": render_about_project,
+        " Exploratory Data Analysis": render_eda_suite,
+        " Price Prediction": render_price_prediction,
+        " ML Model Comparison": render_model_comparison,
+        " Model Evaluation": render_model_evaluation,
+        " Clustering & PCA": render_clustering_pca,
+        " Hyperparameter Tuning": render_hyperparameter_tuning,
+        " Ensemble Learning": render_ensemble_learning,
+        " Explainable AI": render_explainable_ai,
+        " AI Ethics & Fairness": render_ai_ethics_fairness,
+        " ML Practical Laboratory": render_ml_practical_lab,
+        " Reports & History": render_reports_history,
+        " About Project": render_about_project,
     }
 
     handler = module_router.get(
