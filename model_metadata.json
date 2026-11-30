@@ -1,0 +1,59 @@
+{
+  "feature_columns": [
+    "Area_SqFt",
+    "BHK",
+    "Bathrooms",
+    "Property_Age_Years",
+    "Distance_Metro_km",
+    "Floor_Number",
+    "Total_Floors",
+    "Parking_Slots",
+    "Swimming_Pool",
+    "Gymnasium",
+    "Gated_Security",
+    "Power_Backup",
+    "Clubhouse",
+    "City",
+    "Locality",
+    "Property_Type",
+    "Furnishing_Status"
+  ],
+  "models": {
+    "Linear Regression": {
+      "file": "linear_regression.pkl",
+      "metrics": {
+        "MAE": 41.948,
+        "MSE": 3101.434,
+        "RMSE": 55.691,
+        "R2": 0.9049,
+        "Adjusted_R2": 0.8769,
+        "MAPE_Pct": 26.68
+      },
+      "train_time_ms": 20.82
+    },
+    "Decision Tree": {
+      "file": "decision_tree.pkl",
+      "metrics": {
+        "MAE": 48.463,
+        "MSE": 5541.702,
+        "RMSE": 74.443,
+        "R2": 0.8301,
+        "Adjusted_R2": 0.7801,
+        "MAPE_Pct": 23.87
+      },
+      "train_time_ms": 16.8
+    },
+    "Random Forest": {
+      "file": "random_forest.pkl",
+      "metrics": {
+        "MAE": 32.287,
+        "MSE": 2307.321,
+        "RMSE": 48.035,
+        "R2": 0.9293,
+        "Adjusted_R2": 0.9084,
+        "MAPE_Pct": 16.4
+      },
+      "train_time_ms": 242.17
+    }
+  }
+}
