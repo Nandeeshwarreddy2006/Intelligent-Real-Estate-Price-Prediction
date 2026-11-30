@@ -22,27 +22,27 @@ PROPTECH_PALETTE = [
 
 NAV_SECTIONS: Dict[str, List[str]] = {
     "Overview & Data": [
-        "1. Home Dashboard",
-        "2. Dataset Explorer",
-        "3. Data Preprocessing",
-        "4. Exploratory Data Analysis",
+        " Home Dashboard",
+        " Dataset Explorer",
+        " Data Preprocessing",
+        " Exploratory Data Analysis",
     ],
     "Modeling & Optimization": [
-        "5. Price Prediction",
-        "6. ML Model Comparison",
-        "7. Model Evaluation",
-        "8. Clustering & PCA",
-        "9. Hyperparameter Tuning",
-        "10. Ensemble Learning",
+        " Price Prediction",
+        " ML Model Comparison",
+        " Model Evaluation",
+        " Clustering & PCA",
+        " Hyperparameter Tuning",
+        " Ensemble Learning",
     ],
     "Trust, Labs & Reports": [
-        "11. Explainable AI",
-        "12. AI Ethics & Fairness",
-        "13. ML Practical Laboratory",
-        "14. Reports & History",
+        " Explainable AI",
+        " AI Ethics & Fairness",
+        " ML Practical Laboratory",
+        " Reports & History",
     ],
     "Info": [
-        "15. About Project",
+        " About Project",
     ],
 }
 
